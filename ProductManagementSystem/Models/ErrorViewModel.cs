@@ -1,4 +1,4 @@
-namespace SW15Inventory.Models
+namespace ProductManagementSystem.Models
 {
     public class ErrorViewModel
     {

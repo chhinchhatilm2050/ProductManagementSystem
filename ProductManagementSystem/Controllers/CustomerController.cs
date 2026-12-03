@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 
-namespace SW15Inventory.Controllers
+namespace ProductManagementSystem.Controllers
 {
     public class CustomerController : Controller
     {

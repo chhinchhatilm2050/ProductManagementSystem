@@ -1,8 +1,8 @@
 using Microsoft.AspNetCore.Mvc;
-using SW15Inventory.Models;
+using ProductManagementSystem.Models;
 using System.Diagnostics;
 
-namespace SW15Inventory.Controllers
+namespace ProductManagementSystem.Controllers
 {
     public class HomeController : Controller
     {
@@ -19,6 +19,11 @@ namespace SW15Inventory.Controllers
         }
 
         public IActionResult Privacy()
+        {
+            return View();
+        }
+
+        public IActionResult About()
         {
             return View();
         }
